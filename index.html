@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Snake Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="game-container">
+    <!-- HUD -->
+    <div id="hud">
+      <div>Score: <span id="score">0</span></div>
+      <div>Best: <span id="best">0</span></div>
+    </div>
+
+    <!-- Canvas -->
+    <canvas id="gameCanvas"></canvas>
+
+    <!-- Overlay Start -->
+    <div id="overlay" class="overlay">
+      <h1>🐍 Snake</h1>
+      <p>Swipe ya Arrow keys se snake ko chalao</p>
+      <button id="startBtn">Start Game</button>
+    </div>
+
+    <!-- Game Over -->
+    <div id="gameOver" class="overlay hidden">
+      <h1>Game Over!</h1>
+      <p>Score: <span id="finalScore">0</span></p>
+      <p>Best: <span id="finalBest">0</span></p>
+      <button id="reviveBtn" class="ad-btn">📺 Watch Ad → Revive</button>
+      <button id="playAgainBtn">Play Again</button>
+    </div>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
